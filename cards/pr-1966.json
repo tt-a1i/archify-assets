@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1966,
+  "author": "zw-g",
+  "title": "fix(browser): keep headless Chrome off the Linux desktop keyring",
+  "mergedAt": "2026-12-21T01:58:54Z",
+  "mergeCommit": "d17d4d840d09988454e861b7b881763ef30613a1",
+  "url": "https://github.com/tt-a1i/archify/pull/1966"
+}
