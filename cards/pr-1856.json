@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1856,
+  "author": "iruzen-dono",
+  "title": "fix(architecture): repeat facing-route straightening until settled",
+  "mergedAt": "2026-12-22T01:55:26Z",
+  "mergeCommit": "ff4d189b6e33a5039b308c098dd161b4c26fabfc",
+  "url": "https://github.com/tt-a1i/archify/pull/1856"
+}
