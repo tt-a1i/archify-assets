@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1985,
+  "author": "1clipse",
+  "title": "feat(viewer): add hover tooltip toggle for native SVG <title> elements",
+  "mergedAt": "2026-12-22T13:11:16Z",
+  "mergeCommit": "3665be5b6b0129b1ad2c4e798a7ba7aff61500df",
+  "url": "https://github.com/tt-a1i/archify/pull/1985"
+}
