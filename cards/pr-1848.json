@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1848,
+  "author": "andres-sacco",
+  "title": "feat(code-analysis): let an external source map rules to the boundary category",
+  "mergedAt": "2026-12-22T02:02:54Z",
+  "mergeCommit": "7cc614a64a3a7a9dd415100a3033db46b13a3c0e",
+  "url": "https://github.com/tt-a1i/archify/pull/1848"
+}
