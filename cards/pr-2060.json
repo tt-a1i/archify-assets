@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2060,
+  "author": "HengYangDS",
+  "title": "feat(architecture): flag wires near outlines and labels far from their routes",
+  "mergedAt": "2026-12-22T13:19:06Z",
+  "mergeCommit": "87d609cb1578fb88ba94b010dfe983b79e155a26",
+  "url": "https://github.com/tt-a1i/archify/pull/2060"
+}
