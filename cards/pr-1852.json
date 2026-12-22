@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1852,
+  "author": "Parsa-Emami",
+  "title": "test(code-analysis): preserve cmd.exe quoting in baseline review",
+  "mergedAt": "2026-12-22T01:37:30Z",
+  "mergeCommit": "139d6b6b0f05dcefa74df6de799a6d8e8e1c1510",
+  "url": "https://github.com/tt-a1i/archify/pull/1852"
+}
