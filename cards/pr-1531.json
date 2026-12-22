@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1531,
+  "author": "helmipradita",
+  "title": "fix(viewer): narrow reprobe to font readiness and preset changes",
+  "mergedAt": "2026-12-22T02:09:33Z",
+  "mergeCommit": "b93d8bb4c96df26a79d91490d1f58ad46fe9a6b4",
+  "url": "https://github.com/tt-a1i/archify/pull/1531"
+}
