@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2061,
+  "author": "adehad",
+  "title": "fix(story): clip sequence messages under the pinned cast in every zoomed shot",
+  "mergedAt": "2026-12-22T13:44:35Z",
+  "mergeCommit": "2f62c9bc421deb5eec36ee912dea331bc9140086",
+  "url": "https://github.com/tt-a1i/archify/pull/2061"
+}
