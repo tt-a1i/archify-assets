@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 571,
+  "author": "Laurie-Lin",
+  "title": "feat(sequence): support self-messages",
+  "mergedAt": "2026-12-22T15:42:51Z",
+  "mergeCommit": "440d806133092227ce61a829776fc6e592872869",
+  "url": "https://github.com/tt-a1i/archify/pull/571"
+}
