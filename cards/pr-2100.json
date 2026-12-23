@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2100,
+  "author": "sx4im",
+  "title": "fix(mcp): route receipt-only compare publish errors through commit failure",
+  "mergedAt": "2026-12-23T05:13:07Z",
+  "mergeCommit": "3384ab3073051e4fb4e2cb2cf5db4be7a75586cc",
+  "url": "https://github.com/tt-a1i/archify/pull/2100"
+}
