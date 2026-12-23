@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2107,
+  "author": "andres-sacco",
+  "title": "docs(community): add dagster-dataflow package",
+  "mergedAt": "2026-12-23T05:07:19Z",
+  "mergeCommit": "0ef6d7d8ae0bc7eac23e9cba51b32a9cae0b3577",
+  "url": "https://github.com/tt-a1i/archify/pull/2107"
+}
