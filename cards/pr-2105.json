@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2105,
+  "author": "andres-sacco",
+  "title": "docs(community): pin archunit-sarif evidence to the pass-results converter",
+  "mergedAt": "2026-12-23T05:10:33Z",
+  "mergeCommit": "bb659196d51969ddbd6bd10dcbf22376f1c8df95",
+  "url": "https://github.com/tt-a1i/archify/pull/2105"
+}
