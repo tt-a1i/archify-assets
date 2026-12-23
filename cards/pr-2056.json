@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2056,
+  "author": "AdityaxDeore",
+  "title": "fix(code-analysis): show --scope as PR-only in usage",
+  "mergedAt": "2026-12-23T05:18:44Z",
+  "mergeCommit": "9b321d1221ce4391bc0f491d6f36b18cd6d2bf23",
+  "url": "https://github.com/tt-a1i/archify/pull/2056"
+}
