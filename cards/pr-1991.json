@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1991,
+  "author": "Jay1023CN",
+  "title": "fix(lifecycle): hide detached junction dots during Direct Edit",
+  "mergedAt": "2026-12-23T13:29:23Z",
+  "mergeCommit": "76eb3bcdc19346090864202db5aee601f494c075",
+  "url": "https://github.com/tt-a1i/archify/pull/1991"
+}
