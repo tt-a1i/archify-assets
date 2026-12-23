@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2072,
+  "author": "sx4im",
+  "title": "test(update-notifier): decouple claim coordination from 50ms timeout",
+  "mergedAt": "2026-12-23T03:28:10Z",
+  "mergeCommit": "56c5cfc5a00db7371f4d2da306e4d5e1cb31cafa",
+  "url": "https://github.com/tt-a1i/archify/pull/2072"
+}
