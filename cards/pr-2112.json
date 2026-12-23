@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2112,
+  "author": "lucaszevan",
+  "title": "fix(explainer): let a diagram that failed to open be retried",
+  "mergedAt": "2026-12-23T13:40:02Z",
+  "mergeCommit": "99f4646d4e2686252a097b2c30f77eb0f9dea516",
+  "url": "https://github.com/tt-a1i/archify/pull/2112"
+}
