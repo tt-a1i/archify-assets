@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2113,
+  "author": "M-Colley",
+  "title": "fix(dataflow): emit explicit diagnostic for unrouted self-loop flows",
+  "mergedAt": "2026-12-24T16:27:06Z",
+  "mergeCommit": "843f8732cb980c200aa98cfef597d8a22abfd579",
+  "url": "https://github.com/tt-a1i/archify/pull/2113"
+}
