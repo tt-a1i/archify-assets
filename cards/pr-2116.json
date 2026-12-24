@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2116,
+  "author": "MannXo",
+  "title": "perf(erd): speed up the grid placement cost search without changing output",
+  "mergedAt": "2026-12-24T17:07:54Z",
+  "mergeCommit": "56c329c3dcd913308525c15d85a8dee3fd81eaa5",
+  "url": "https://github.com/tt-a1i/archify/pull/2116"
+}
