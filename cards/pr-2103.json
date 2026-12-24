@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2103,
+  "author": "andres-sacco",
+  "title": "feat(code-analysis): record the rule outcomes a SARIF report states",
+  "mergedAt": "2026-12-24T15:44:26Z",
+  "mergeCommit": "d00131ea1cd735982877817a2b927d17c124070e",
+  "url": "https://github.com/tt-a1i/archify/pull/2103"
+}
