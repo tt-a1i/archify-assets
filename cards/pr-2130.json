@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2130,
+  "author": "ooiuuii",
+  "title": "test(workflow): distinguish shifted and new node overlaps in heading repairs",
+  "mergedAt": "2026-12-24T15:47:14Z",
+  "mergeCommit": "765e7f331d464de23e937d0eb00d9eec4cc1f4a5",
+  "url": "https://github.com/tt-a1i/archify/pull/2130"
+}
