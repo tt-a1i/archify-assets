@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2098,
+  "author": "HengYangDS",
+  "title": "feat(architecture): use local frame channels for automatic deployments",
+  "mergedAt": "2026-12-24T16:54:25Z",
+  "mergeCommit": "7127047c8eef2ccb39bde1f07e1f4f7eaf78d092",
+  "url": "https://github.com/tt-a1i/archify/pull/2098"
+}
