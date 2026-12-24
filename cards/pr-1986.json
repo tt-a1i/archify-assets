@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1986,
+  "author": "ooiuuii",
+  "title": "fix(viewer): remove fixed WebM duration from export and recording messages",
+  "mergedAt": "2026-12-24T16:36:23Z",
+  "mergeCommit": "2b3a7c061f4a6744c4068d124ad597b83ea7f201",
+  "url": "https://github.com/tt-a1i/archify/pull/1986"
+}
