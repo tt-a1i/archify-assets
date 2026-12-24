@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2109,
+  "author": "Aarpit688",
+  "title": "fix(cli): drop stale Kotlin question-mode note and list changes in help",
+  "mergedAt": "2026-12-24T16:21:48Z",
+  "mergeCommit": "3399606016a74508c0501fe312c1e37df1ab55f6",
+  "url": "https://github.com/tt-a1i/archify/pull/2109"
+}
