@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2095,
+  "author": "andres-sacco",
+  "title": "feat(timeline): accept date-only YYYY-MM-DD milestones",
+  "mergedAt": "2026-12-24T15:24:26Z",
+  "mergeCommit": "876d1c40c320669f0c352bcd771dd0d8a0862717",
+  "url": "https://github.com/tt-a1i/archify/pull/2095"
+}
