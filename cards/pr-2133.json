@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2133,
+  "author": "aryanbonigala",
+  "title": "fix(story): pause Stage animations before seeking to a held shot",
+  "mergedAt": "2026-12-24T15:56:55Z",
+  "mergeCommit": "37c096fa2509699cd986ad0c6ab5bcd94f871fdb",
+  "url": "https://github.com/tt-a1i/archify/pull/2133"
+}
