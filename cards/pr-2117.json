@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2117,
+  "author": "MannXo",
+  "title": "perf(architecture): skip route segments clear of a peer's bounds in route exchange",
+  "mergedAt": "2026-12-24T16:46:52Z",
+  "mergeCommit": "35fc9218707b99959a9d5cc0fb5ed99e9a903011",
+  "url": "https://github.com/tt-a1i/archify/pull/2117"
+}
