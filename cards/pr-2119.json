@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2119,
+  "author": "7awras",
+  "title": "fix(class): preserve commas inside quoted parameter literals",
+  "mergedAt": "2026-12-25T01:38:38Z",
+  "mergeCommit": "a2a52fb7aed80a339032f3d10c475ba1e2878287",
+  "url": "https://github.com/tt-a1i/archify/pull/2119"
+}
