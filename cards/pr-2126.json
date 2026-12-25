@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2126,
+  "author": "gold-beyond",
+  "title": "feat(code-analysis): support zh-TW Traditional Chinese locale",
+  "mergedAt": "2026-12-25T01:27:46Z",
+  "mergeCommit": "07882cd62adb44b438a7840ed4f5fa5906a6a6b2",
+  "url": "https://github.com/tt-a1i/archify/pull/2126"
+}
