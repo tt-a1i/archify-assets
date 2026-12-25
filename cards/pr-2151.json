@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2151,
+  "author": "aryanbonigala",
+  "title": "fix(explainer): report spaced asterisks instead of dropping them",
+  "mergedAt": "2026-12-25T02:52:25Z",
+  "mergeCommit": "f61cf907af921d3f0148720ea57a827b614b7cd3",
+  "url": "https://github.com/tt-a1i/archify/pull/2151"
+}
