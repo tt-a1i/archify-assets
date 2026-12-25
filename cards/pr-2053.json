@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2053,
+  "author": "gold-beyond",
+  "title": "fix(viewer): follow Lifecycle walk choreography in WebM recording",
+  "mergedAt": "2026-12-25T01:55:38Z",
+  "mergeCommit": "82efa6ef169654469ec0948798c0c0320554db21",
+  "url": "https://github.com/tt-a1i/archify/pull/2053"
+}
