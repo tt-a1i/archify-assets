@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2120,
+  "author": "CJstate",
+  "title": "fix(delta): accept selected-layout SVGs and match exact SVG attributes",
+  "mergedAt": "2026-12-25T01:48:39Z",
+  "mergeCommit": "f5e1767d1f8f7923bd479528424c89ae69c895e3",
+  "url": "https://github.com/tt-a1i/archify/pull/2120"
+}
