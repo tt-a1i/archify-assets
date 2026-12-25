@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2152,
+  "author": "Jay1023CN",
+  "title": "fix: reject explicitly hidden crossover underlays",
+  "mergedAt": "2026-12-25T02:36:26Z",
+  "mergeCommit": "cfde57ab4d28b693ef1ac118f655ef9b58fc2ff3",
+  "url": "https://github.com/tt-a1i/archify/pull/2152"
+}
