@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2165,
+  "author": "alipajand",
+  "title": "fix(workflow): make group label route conflicts repairable",
+  "mergedAt": "2026-12-26T03:07:23Z",
+  "mergeCommit": "661ed0a13345ca4ef048f7c3616b477483bcee53",
+  "url": "https://github.com/tt-a1i/archify/pull/2165"
+}
