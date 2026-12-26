@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2150,
+  "author": "PurrlogicTR",
+  "title": "fix(renderers): keep accented and non-Latin words whole in wrapped captions",
+  "mergedAt": "2026-12-26T03:01:57Z",
+  "mergeCommit": "b6285002567cbb8737bc5a5e3c2f34207f470973",
+  "url": "https://github.com/tt-a1i/archify/pull/2150"
+}
