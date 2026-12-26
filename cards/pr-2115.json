@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2115,
+  "author": "MannXo",
+  "title": "perf(ci): classify locale catalog changes without full regression",
+  "mergedAt": "2026-12-26T02:54:56Z",
+  "mergeCommit": "ff18418d0ca2822a70d8596a29312984b7c365ac",
+  "url": "https://github.com/tt-a1i/archify/pull/2115"
+}
