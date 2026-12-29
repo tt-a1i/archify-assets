@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1965,
+  "author": "bryan-k-thompson",
+  "title": "fix(code-analysis): resolve sibling Python imports and warn when internal imports collapse",
+  "mergedAt": "2026-12-29T02:26:56Z",
+  "mergeCommit": "e5705ad83f539df66b44ff81e6a60054041c92fc",
+  "url": "https://github.com/tt-a1i/archify/pull/1965"
+}
