@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2184,
+  "author": "aryanbonigala",
+  "title": "fix(explainer): keep the number an ordered list starts from",
+  "mergedAt": "2026-12-29T02:11:12Z",
+  "mergeCommit": "3deaddd7243d639c91c9a851dd1b10fd7855e947",
+  "url": "https://github.com/tt-a1i/archify/pull/2184"
+}
