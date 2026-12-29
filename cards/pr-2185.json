@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2185,
+  "author": "aryanbonigala",
+  "title": "fix(shared): accept the overlayfs copy-up of the temp directory's parents",
+  "mergedAt": "2026-12-29T02:01:13Z",
+  "mergeCommit": "070cbcd53c36ad9bd221b10eae318455bdd49836",
+  "url": "https://github.com/tt-a1i/archify/pull/2185"
+}
