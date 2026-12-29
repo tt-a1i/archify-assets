@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2190,
+  "author": "sx4im",
+  "title": "fix(explainer): accept parenthesized ordered list markers",
+  "mergedAt": "2026-12-29T12:39:15Z",
+  "mergeCommit": "018c51d73380ed5f89ec7ab88525e1958d4f03c5",
+  "url": "https://github.com/tt-a1i/archify/pull/2190"
+}
