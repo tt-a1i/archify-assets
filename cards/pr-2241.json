@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2241,
+  "author": "amShivRai",
+  "title": "fix(website): accept Mermaid timeline dates without a space before the colon",
+  "mergedAt": "2026-12-31T12:05:48Z",
+  "mergeCommit": "36111ffdc3390254cef1ae99e158f65b0f72e99a",
+  "url": "https://github.com/tt-a1i/archify/pull/2241"
+}
