@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 1598,
+  "author": "Lanxe-QwQ",
+  "title": "fix(security): harden core git invocations and skip Windows script shims on PATH",
+  "mergedAt": "2026-12-31T12:12:11Z",
+  "mergeCommit": "22633de02b21aae5dc49acfd199669f7e1b4e8cc",
+  "url": "https://github.com/tt-a1i/archify/pull/1598"
+}
