@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2240,
+  "author": "dga2024",
+  "title": "fix(story): emit valid tailEnd and PowerPoint Desktop OOXML scaffolding",
+  "mergedAt": "2026-12-31T12:02:37Z",
+  "mergeCommit": "dbb2f7dc53a2be577a145650737f05d0b1092dc6",
+  "url": "https://github.com/tt-a1i/archify/pull/2240"
+}
