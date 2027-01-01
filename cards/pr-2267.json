@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2267,
+  "author": "helmipradita",
+  "title": "perf(architecture): skip repeated dense layouts that cannot improve the score",
+  "mergedAt": "2027-01-01T01:55:18Z",
+  "mergeCommit": "514491706569285b8dbc946c6a36776c001d0325",
+  "url": "https://github.com/tt-a1i/archify/pull/2267"
+}
