@@ -1,0 +1,10 @@
+{
+  "templateVersion": 2,
+  "repository": "tt-a1i/archify",
+  "number": 2269,
+  "author": "aryanbonigala",
+  "title": "fix(code-analysis): resolve types used through Java and Kotlin star imports",
+  "mergedAt": "2027-01-01T13:22:13Z",
+  "mergeCommit": "e0197b234cdb055e7d5f4e673d92706b64e9f9ba",
+  "url": "https://github.com/tt-a1i/archify/pull/2269"
+}
